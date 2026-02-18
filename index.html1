@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nvd6r</title>
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body{
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      min-height: 100vh;
+      background: radial-gradient(circle at 20% 10%, #2a2f9c 0%, #0b0f2a 55%, #050714 100%);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px;
+      direction: rtl;
+    }
+
+    .wrap{
+      width: 100%;
+      max-width: 560px;
+    }
+
+    .hero{
+      text-align: center;
+      padding: 18px 16px 10px;
+    }
+
+    .pfp{
+      width: 110px;
+      height: 110px;
+      border-radius: 26px;
+      margin: 0 auto 14px;
+      border: 2px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.05);
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.45);
+    }
+
+    .pfp img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .name{
+      font-size: 54px;
+      letter-spacing: 3px;
+      font-weight: 900;
+      background: linear-gradient(180deg, #ffffff 0%, #aeb7ff 40%, #6d7cff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-transform: uppercase;
+      direction: ltr;
+    }
+
+    .tag{
+      margin-top: 10px;
+      opacity: .7;
+      letter-spacing: 4px;
+      font-size: 12px;
+      text-transform: uppercase;
+      direction: ltr;
+    }
+
+    .hint{
+      margin-top: 18px;
+      opacity: .35;
+      letter-spacing: 2px;
+      font-size: 12px;
+      direction: ltr;
+    }
+
+    .cards{
+      margin-top: 26px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: 22px;
+      padding: 18px 18px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+      backdrop-filter: blur(10px);
+    }
+
+    .title{
+      color: #ffcc66;
+      font-weight: 900;
+      font-size: 18px;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+      direction: ltr;
+      text-align: left;
+    }
+
+    .desc{
+      opacity: .82;
+      line-height: 1.8;
+      font-size: 15px;
+    }
+
+    .links{
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    a.btn{
+      text-decoration: none;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: #fff;
+      transition: 0.2s ease;
+      direction: ltr;
+      font-family: inherit;
+      font-size: 15px;
+    }
+
+    a.btn:hover{
+      transform: translateY(-2px);
+      background: rgba(255,255,255,0.11);
+      border-color: rgba(255,255,255,0.18);
+    }
+
+    .left{
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      text-align: left;
+    }
+
+    .big{
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .small{
+      opacity: .55;
+      font-size: 12px;
+    }
+
+    .arrow{
+      opacity: .55;
+      font-size: 18px;
+    }
+
+    .footer{
+      text-align: center;
+      margin-top: 18px;
+      opacity: .35;
+      font-size: 12px;
+      direction: ltr;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <div class="hero">
+      <div class="pfp">
+        <img src="pfp.png" alt="nvd6r" />
+      </div>
+
+      <div class="name">NVD6R</div>
+      <div class="tag">DIGITAL CREATOR</div>
+      <div class="hint">CLICK ANYWHERE</div>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="title">WHO IS HE?</div>
+        <div class="desc">
+          هلا انا <b>نايف</b> 👋<br>
+          رسام… واحياناً انشر ميم 😼
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="title">LINKS</div>
+
+        <div class="links">
+          <a class="btn" href="https://www.instagram.com/nvd6r?igsh=MWhycmVsdWJ4dXNnOQ==" target="_blank">
+            <div class="left">
+              <div class="big">Instagram</div>
+              <div class="small">@nvd6r</div>
+            </div>
+            <div class="arrow">↗</div>
+          </a>
+
+          <a class="btn" href="https://www.tiktok.com/@xp_m" target="_blank">
+            <div class="left">
+              <div class="big">TikTok</div>
+              <div class="small">@xp_m</div>
+            </div>
+            <div class="arrow">↗</div>
+          </a>
+
+          <a class="btn" href="discord://-/users/1152418516025233488">
+            <div class="left">
+              <div class="big">Discord</div>
+              <div class="small">nuyny_</div>
+            </div>
+            <div class="arrow">↗</div>
+          </a>
+
+          <a class="btn" href="https://giphy.com/nvd6r" target="_blank">
+            <div class="left">
+              <div class="big">GIPHY</div>
+              <div class="small">giphy.com/nvd6r</div>
+            </div>
+            <div class="arrow">↗</div>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="footer">
+      © nvd6r
+    </div>
+
+  </div>
+</body>
+</html>
